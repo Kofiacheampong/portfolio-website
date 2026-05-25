@@ -2,10 +2,10 @@
   {
     "title": "Homelab Infrastructure Monitoring Stack",
     "emoji": "📊",
-    "description": "A full observability stack using Prometheus, Grafana, Alertmanager, Docker, and Caddy to monitor Pi-hole traffic and multi-host system metrics with automated alerts and backups.",
+    "description": "A cloud-ready monitoring stack using Prometheus, Grafana, Alertmanager, Docker, and Caddy to track Pi-hole traffic and multi-host system metrics with automated alerts and backups.",
     "link": "https://github.com/Kofiacheampong/homelab",
     "technologies": ["Docker", "Prometheus", "Grafana", "Alertmanager", "Caddy", "Linux"],
-    "category": "Observability"
+    "category": "Infrastructure"
   },
   {
     "title": "EuroShots 2024 Football Data Analysis",
@@ -16,20 +16,20 @@
     "category": "Data"
   },
   {
-    "title": "Restaurant Sales & Menu Insights",
+    "title": "Restaurant IT Operations & Sales Insights",
     "emoji": "📈",
-    "description": "Operational data work supporting restaurant teams with customer behavior, sales trend analysis, and menu performance insights for leadership decision-making.",
+    "description": "IT support and operational data work for restaurant teams, connecting reliable systems with customer behavior, sales trend analysis, and menu performance insights.",
     "link": "",
-    "technologies": ["Data Analysis", "Sales Trends", "Customer Behavior", "Business Insights"],
-    "category": "Data"
+    "technologies": ["IT Support", "Data Analysis", "Sales Trends", "Business Insights"],
+    "category": "Operations"
   },
   {
-    "title": "UX Testing & Product Refinement",
+    "title": "Technical Workflow & UX Refinement",
     "emoji": "🧭",
-    "description": "UX/UI work using usability testing, A/B testing, and cross-functional feedback to refine digital product experiences and improve user engagement.",
+    "description": "Workflow and UX work using usability testing, A/B testing, and cross-functional feedback to make technical tools easier for teams to use.",
     "link": "",
-    "technologies": ["UX Research", "A/B Testing", "Wireframes", "User Feedback"],
-    "category": "UX"
+    "technologies": ["Technical Operations", "UX Research", "A/B Testing", "User Feedback"],
+    "category": "Operations"
   },
   {
     "title": "JAM Construction Estimation Workflow",
