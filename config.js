@@ -4,8 +4,8 @@ const CONFIG = {
   isLocal: window.location.protocol === 'file:' || 
            window.location.hostname === 'localhost' || 
            window.location.hostname === '127.0.0.1' ||
-           window.location.port !== '' && (window.location.port === '8080' || window.location.port === '8000') ||
-           !window.location.hostname.includes('kofiarcher.com'),
+           window.location.port === '8080' ||
+           window.location.port === '8000',
   
   // Base paths for different environments
   paths: {

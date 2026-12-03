@@ -11,7 +11,7 @@ SSH_KEY="$HOME/.ssh/github_deploy_key"   # leave empty to use ssh-agent
 
 REMOTE_TMP_DIR="/home/$USER/portfolio_tmp"
 REMOTE_LIVE_DIR="/var/www/portfolio"
-LOCAL_DIR="/Users/kofiarcher/Portfolio"
+LOCAL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 DOMAIN="kofiarcher.com"
 USE_SUBDIRECTORY=true
@@ -47,15 +47,7 @@ rsync -avz -e "$RSYNC_SSH" \
 # =======================
 echo "🚚 Deploying to live directory..."
 
-ssh $SSH_OPTS "$USER@$HOST" "
-  sudo mkdir -p $REMOTE_LIVE_DIR && \
-  sudo rsync -a --delete $REMOTE_TMP_DIR/ $REMOTE_LIVE_DIR/ && \
-  sudo rm -rf $REMOTE_TMP_DIR && \
-  sudo chown -R nginx:nginx $REMOTE_LIVE_DIR && \
-  sudo find $REMOTE_LIVE_DIR -type d -exec chmod 755 {} \; && \
-  sudo find $REMOTE_LIVE_DIR -type f -exec chmod 644 {} \; && \
-  sudo restorecon -Rv $REMOTE_LIVE_DIR
-"
+ssh $SSH_OPTS "$USER@$HOST" "sudo mkdir -p \"$REMOTE_LIVE_DIR\" && sudo rsync -a --delete \"$REMOTE_TMP_DIR/\" \"$REMOTE_LIVE_DIR/\" && sudo rm -rf \"$REMOTE_TMP_DIR\" && sudo chown -R nginx:nginx \"$REMOTE_LIVE_DIR\" && sudo find \"$REMOTE_LIVE_DIR\" -type d -exec chmod 755 {} \\; && sudo find \"$REMOTE_LIVE_DIR\" -type f -exec chmod 644 {} \\; && sudo restorecon -Rv \"$REMOTE_LIVE_DIR\""
 
 # =======================
 # 3. Test Nginx config

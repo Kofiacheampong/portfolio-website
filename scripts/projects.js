@@ -47,10 +47,10 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    projects.forEach((project, index) => {
+    projects.forEach(project => {
+
       const card = document.createElement("div");
-      card.className = "project-card-wrapper fade-in";
-      card.style.animationDelay = `${index * 0.1}s`;
+      card.className = "project-card-wrapper";
       card.dataset.category = project.category || '';
 
       const projectCard = document.createElement('div');
@@ -118,6 +118,8 @@ document.addEventListener("DOMContentLoaded", () => {
       card.appendChild(projectCard);
       container.appendChild(card);
     });
+
+    if (typeof observeAnimated === 'function') observeAnimated(container);
   }
 
   function createMessage(title, message) {
